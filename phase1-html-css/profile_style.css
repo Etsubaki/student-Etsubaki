@@ -1,0 +1,13 @@
+header{
+    background-color: #f1c09f;
+    padding-left: 40px;
+    padding-top: 1px;
+    padding-bottom: 5px;
+}
+
+footer{
+    background-color: #f1c09f;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+}
