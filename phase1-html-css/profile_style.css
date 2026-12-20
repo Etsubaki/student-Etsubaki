@@ -5,9 +5,52 @@ header{
     padding-bottom: 5px;
 }
 
+h3{
+    color: red;
+}
+
 footer{
     background-color: #f1c09f;
     padding: 16px;
     display: flex;
     justify-content: center;
 }
+
+img{
+   height: 200px;
+   width: 200px;
+}
+
+.content{
+    display: flex;
+    gap: 16px;
+}
+
+.left{
+    width: 50%;
+    background-color: #fffde6;
+    padding-left: 20px;
+}
+
+.right{
+    flex: 1;
+    background-color: #fffde6;
+    padding-left: 20px;
+}
+
+.left img{
+    display: flex;
+}
+
+table{
+    text-align: left;
+}
+
+th{
+    padding-left: 20px;
+}
+
+td{
+    padding-left: 30px;
+}
+
